@@ -11,25 +11,25 @@ cask "hookset" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "aaa2dbadec820e0d17620ae5e3ed315ca46cd63a3aca6caddcd1b2c7b4c3bd56"
+      sha256 "e331938e049d03cbffdf04f94c5d3d3fe4c416de155e61e9e72b7c7328004095"
       url "https://github.com/bulga138/hookset/releases/download/v#{version}/hookset_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "82bf9ec17c8fbd9c68239548c662548d0a99e19893c1853f5aaf0a9de83b6f04"
+      sha256 "f450d45a1e0b41ea8786a8767f22f5b5327e98666937cc95715b276e64d0cc1d"
       url "https://github.com/bulga138/hookset/releases/download/v#{version}/hookset_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cf3ace3776d908573c821d859e8a91675b06bd0e35a10069f4af77c340a2b81e"
+      sha256 "ca741b7b0a8a782c5ce5f9744108f0538cf39938238b58c7bbdcd436e902b4a9"
       url "https://github.com/bulga138/hookset/releases/download/v#{version}/hookset_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6c3b2cfe1bbb2de36d1fddf8c42dd99f936767b34628f316336c7a16bc15848e"
+      sha256 "71186df19b3cf1b6ce099e072fb57912c9ed4936280abad69b1b8cf1152b4387"
       url "https://github.com/bulga138/hookset/releases/download/v#{version}/hookset_#{version}_linux_amd64.tar.gz"
     end
   end
